@@ -1,0 +1,102 @@
+/* color de fondo para cada uno de los divs*/
+
+#lenguaje1{
+    background-color: #99b354ff;
+    text-align: right;
+}
+#lenguaje2{
+    background-color: #26b4be;
+    text-align: center;
+
+}
+#lenguaje3{
+    background-color: #ac1a249c;
+    text-align: left;
+
+}
+#lenguaje4{
+    background-color: #8d85b9;
+    text-align: left;
+
+}
+#lenguaje5{
+    background-color: #87ab22;
+    text-align: center;
+
+}
+#lenguaje6{
+    background-color: #22ab4b;
+    text-align: right;
+
+}
+
+
+/* estilos para el grid
+
+*/
+.grid-container {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    padding:10px;
+    gap: 5px;
+    margin: 5px;
+
+}
+
+/* estilos para el header(primer div) tanto la imagen como el texto */
+.grid-header {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    
+}
+
+
+
+/* estilos para la imagen del header(primer div) */
+.grid-header img {
+    width: 80px;
+    height: 60px;
+}
+
+/* estilos para las imagenes*/
+.grid-container img {
+    width:80px; 
+    height:60px;
+
+}
+
+/*cambiar estilos para los divs*/
+div {
+    border-radius: 20px;
+    padding: 15px;
+    border: 2px solid #2b220a;  /* ancho, estilo y color */
+}
+
+/* estilos para los titulos h2*/
+h2, p {
+    color: #18133f;
+    font-weight: bold;
+}
+
+h2{
+    text-align: center;
+}
+
+/* estilos para el tercer div*/
+.final{
+    
+    background-color: #a74e90;
+    padding: 10px;
+    margin: 5px;
+    font-size: 14px;
+    color: #0d43b8;
+
+}
+
+.header-item {
+    display: flex;
+    justify-content: center;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
